@@ -1,0 +1,10 @@
+.git
+.cache
+.vscode
+bin/
+bin-int/
+*/Makefile
+Makefile
+.clangd
+compile_commands.json
+*.sh
